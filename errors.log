@@ -1,0 +1,11 @@
+2025-07-27 at 11:41:20 | ERROR | Failed to get cookies, status code: 403
+2025-07-27 at 14:28:32 | ERROR |  Failed to obtain auth code
+2025-07-27 at 14:29:16 | ERROR |  Failed to obtain auth code
+2025-07-27 at 14:34:09 | ERROR |  Failed to obtain auth code
+2025-07-27 at 14:35:00 | ERROR |  Failed to obtain auth code
+2025-07-27 at 14:35:42 | ERROR |  Failed to obtain auth code
+2025-07-27 at 14:35:48 | ERROR |  Failed to obtain auth code
+2025-07-28 at 02:10:12 | ERROR |  Failed to obtain auth code
+2025-07-28 at 02:11:11 | ERROR |  Failed to obtain auth code
+2025-07-28 at 02:16:53 | ERROR | Failed to perform, curl: (47) Maximum (30) redirects followed. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2025-07-28 at 02:21:33 | ERROR | Failed to perform, curl: (47) Maximum (30) redirects followed. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
